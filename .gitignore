@@ -5,6 +5,7 @@
 app
 bin/
 build/
+TODO.txt
 
 # LSP, tooling, and compile databases
 compile_commands.json

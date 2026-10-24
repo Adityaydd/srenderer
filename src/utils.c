@@ -2,8 +2,9 @@
 #include <SDL3/SDL_rect.h>
 #include <cglm/mat4.h>
 #include <cglm/types.h>
+#include <xmmintrin.h>
 
-float g_Yangle = 100.0f;
+float g_Yangle = 10.0f;
 void getRoatation(mat4 roat) {
 
   float theta = g_Yangle * (PI / 180.0f);
