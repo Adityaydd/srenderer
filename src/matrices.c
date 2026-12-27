@@ -4,7 +4,7 @@
 #include <string.h>
 
 // camera values
-const struct Vec3 eye = {0.0f, 5.0f, 5.0f};
+const struct Vec3 eye = {3.0f, 5.0f, 0.0f};
 const struct Vec3 target = {0.0f, 0.0f, 0.0f};
 const struct Vec3 up = {0.0f, 1.0f, 0.0f};
 

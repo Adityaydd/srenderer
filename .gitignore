@@ -18,3 +18,6 @@ compile_flags.txt
 *.swp
 *.swo
 *~
+
+# Project planning / personal docs (not for repo)
+RESUME_PROJECT_GUIDE.md

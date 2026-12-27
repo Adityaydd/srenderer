@@ -25,8 +25,8 @@ int main() {
   SDL_Renderer *renderer = SDL_CreateRenderer(window, NULL);
 
   bool running = true;
-  uint64_t frame_start_ns = SDL_GetTicksNS();
   SDL_Event event;
+  uint64_t frame_start_ns = SDL_GetTicksNS();
 
   // clock
   while (running) {
